@@ -1,0 +1,27 @@
+{
+  "name": "fastify",
+  "version": "1.0.0",
+  "description": "Meus estudos sobre o fastify",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server": "nodemon server.js",
+    "teste": "jest"
+  },
+  "author": "Igor Ribeiro da Fonseca",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/mongodb": "^9.0.2",
+    "fastify": "^5.4.0",
+    "fastify-plugin": "^5.0.1",
+    "fastify-swagger": "^5.1.1",
+    "nodemon": "^3.1.10",
+    "uui": "^1.0.7",
+    "zod": "^4.0.5"
+  },
+  "devDependencies": {
+    "autocannon": "^8.0.0",
+    "jest": "^30.0.5",
+    "supertest": "^7.1.4"
+  }
+}

@@ -1,0 +1,58 @@
+###
+GET  http://localhost:3000/api/users
+Content-Type: application/json
+###
+###
+GET  http://localhost:3000/games/6628fe7f64f1256698dfa10a
+Content-Type: application/json
+###
+
+###
+POST http://localhost:3000/games
+Content-Type: application/json
+
+{
+  "name": "Grand Theft Auto V",
+  "description": "GTA V é um jogo de ação e aventura em mundo aberto que se passa no estado fictício de San Andreas, inspirado na Califórnia. Os jogadores podem explorar livremente a cidade de Los Santos e o interior rural, alternando entre três protagonistas com histórias interligadas.",
+  "tags": [
+    "Ação",
+    "Aventura",
+    "Mundo Aberto"
+  ],
+  "platform": [
+    "PC",
+    "PlayStation",
+    "Xbox"
+  ],
+  "steam_link": "https://store.steampowered.com/app/271590/Grand_Theft_Auto_V/",
+  "price": "R$ 59.99"
+}
+
+
+###
+
+###
+PATCH  http://localhost:3000/games/6628fe7f64f1256698dfa10a
+Content-Type: application/json
+
+{
+  "name": "Hollow Knight",
+  "description": "Um desafiador jogo de ação e aventura em 2D ambientado em um vasto mundo subterrâneo cheio de insetos e mistérios.",
+  "tags": [
+    "Metroidvania"
+  ],
+  "platform": [
+    "PC",
+    "PlayStation",
+    "Xbox",
+    "Nintendo Switch"
+  ],
+  "steam_link": "https://store.steampowered.com/app/367520/Hollow_Knight/",
+  "price": "R$ 27.99"
+}
+
+###
+
+###
+DELETE  http://localhost:3000/games/68652dba28036d3b31e25514
+###
