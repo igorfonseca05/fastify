@@ -1,7 +1,8 @@
 const fastify = require('fastify').fastify()
 
 
-fastify.register(require('./rotas'))
+fastify.register(require('./src/plugins/auth'), {prefix: '/api/auth'})
+fastify.register(require('./src/routes/rotas'))
 
 
 

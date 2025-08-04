@@ -1,0 +1,14 @@
+###
+GET http://localhost:3000/api/auth
+Content-Type: application/json
+###
+
+###
+GET http://localhost:3000/api/auth/signup
+Content-Type: application/json
+###
+
+###
+GET http://localhost:3000/api/auth/signin
+Content-Type: application/json
+###
