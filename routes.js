@@ -6,11 +6,7 @@ async function usersRoutes(fastify, options) {
   const collection = fastify.mongo.db.collection("game");
 
   fastify.get("/", async (res, reply) => {
-      // const start = Date.now()
-
-      // while(Date.now() - start < 1000) {}
-       reply.send('Bem vindo a API')
-    // return { message: "oi" };
+    reply.send('Bem vindo a API')
   });
 
 
